@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Amazon Top Reviews Scraper actor on Apify. Top Amazon reviews and rating summary by ASIN on 8 marketplaces outside the US.
 
+![Amazon Top Reviews Scraper output sample](docs/screenshots/amazon-top-reviews-scraper.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
