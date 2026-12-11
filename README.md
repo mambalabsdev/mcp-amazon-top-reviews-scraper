@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs Amazon Top Reviews Scraper actor on Apify. Top 
 
 ## What it does
 
-Give ASINs or product URLs on 8 Amazon marketplaces outside the US. You get one row per product with the rating, ratings count, and star split, and one flat row per top review: about 8 from the marketplace country and up to 5 from other countries, with date, stars, title, full text, variant, verified purchase, and helpful votes.
+Give ASINs or product URLs on 8 Amazon marketplaces outside the US. You get one row per product with the rating, ratings count, and star split, and one flat row per top review: about 8 from the marketplace country and up to 5 from other countries, with date, stars, title, full text, variant, verified purchase, and helpful votes. Each review is tagged with `review_topics`, and each product row counts them in `review_topic_counts`.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 

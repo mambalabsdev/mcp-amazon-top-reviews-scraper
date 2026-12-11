@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Get Amazon top reviews",
     description:
-      "Read the top reviews Amazon shows logged out on a product page, for ASINs or product URLs on amazon.co.uk, .de, .fr, .it, .es, .ca, .co.jp, and .in: about 8 from the marketplace country and up to 5 from other countries, plus the rating, ratings count, and star split. One product row and one row per review. Costs 0.03 USD per product, 0.002 USD per ASIN not on that marketplace, plus a run start. No US marketplace, no paging, no sort.",
+      "Read the top reviews Amazon shows logged out on a product page, for ASINs or product URLs on amazon.co.uk, .de, .fr, .it, .es, .ca, .co.jp, and .in: about 8 from the marketplace country and up to 5 from other countries, plus the rating, ratings count, and star split. One product row and one row per review. Costs 0.03 USD per product, 0.002 USD per ASIN not on that marketplace, plus a run start. No US marketplace, no paging, no sort. Review rows carry review_topics and product rows carry review_topic_counts (price_value, quality, durability, size_fit, delivery_packaging, and more).",
     annotations: {
       title: "Get Amazon top reviews",
       readOnlyHint: false,
